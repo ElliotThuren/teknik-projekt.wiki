@@ -1,0 +1,1 @@
+v.17 Eftersom att jag inte kan koda än så tänkte jag att jag ska göra uppgifter på Code.org, då kanske jag kan lära mig mer om hur det basiska fungerar.
