@@ -1,1 +1,1 @@
-Welcome to the teknik-projekt wiki!
+Jag kommer att lära mig basen av kodning på Code.org
