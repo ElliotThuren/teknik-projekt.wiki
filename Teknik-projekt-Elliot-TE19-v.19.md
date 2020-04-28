@@ -1,0 +1,1 @@
+Idag har jag fortsatt med att koda på Code.org och lärt mig mer om funktioner
